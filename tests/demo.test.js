@@ -1,0 +1,7 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {demos,filterDemos,filterItems,updateCart,cartTotal} from '../src/data.js';
+test('six unique demos and categories',()=>{assert.equal(demos.length,6);assert.equal(new Set(demos.map(d=>d.id)).size,6);for(const d of demos)assert.equal(filterDemos(d.category)[0],d)});
+test('industry filters',()=>{assert.equal(filterDemos('All').length,6);assert.equal(filterDemos('Education').length,1)});
+test('catalogue filters',()=>{for(const d of demos){assert.equal(filterItems(d.items,'All').length,d.items.length);for(const i of d.items)assert.ok(filterItems(d.items,i[2]).every(x=>x[2]===i[2]))}});
+test('cart quantity and total',()=>{const d=demos.find(d=>d.id==='commerce');let c=updateCart({},d.items[0][0],1);c=updateCart(c,d.items[0][0],1);c=updateCart(c,d.items[1][0],1);assert.equal(cartTotal(c,d.items),6797);c=updateCart(c,d.items[0][0],-2);assert.equal(cartTotal(c,d.items),1799);c=updateCart(c,d.items[1][0],-1);assert.deepEqual(c,{})});
+
+test('fictional demo names are distinct while live routes remain stable',()=>{assert.deepEqual(demos.map(d=>d.id),['corporate','commerce','restaurant','realestate','education','creative']);assert.equal(new Set(demos.map(d=>d.name.toLowerCase())).size,6);assert.deepEqual(demos.map(d=>d.name),['Oak Relay Tech','Thread & Day','Olive & Pan','Garden Key Homes','Bright Desk Academy','Ink & Angle Studio']);});

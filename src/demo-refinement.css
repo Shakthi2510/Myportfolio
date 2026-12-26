@@ -1,0 +1,98 @@
+/* Live demo sites only. The personal portfolio's theme remains independent. */
+.demo-shell { --line: color-mix(in srgb, var(--ink) 17%, transparent); }
+.demo-shell .d-nav { gap: 24px; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.demo-shell .d-logo { font-family: var(--heading); font-size: clamp(20px, 2vw, 29px); letter-spacing: -.045em; white-space: nowrap; font-weight: var(--weight); }
+.demo-shell .d-links { gap: clamp(12px, 2vw, 28px); }
+.demo-shell .d-links button { min-height: 44px; font-size: 14px; }
+.demo-shell .d-btn { min-height: 44px; transition: background .2s, opacity .2s, transform .2s; }
+.demo-shell .d-btn:hover { opacity: .85; transform: translateY(-1px); }
+.demo-shell .d-hero h1 { max-width: 15ch; font-size: clamp(44px, 5vw, 76px); line-height: 1.04; letter-spacing: -.05em; }
+.demo-shell .d-hero .copy { padding-right: 48px; }
+.demo-shell .d-hero p { max-width: 43ch; line-height: 1.65; }
+.demo-shell .d-section h2 { font-size: clamp(32px, 3.8vw, 52px); line-height: 1.1; }
+.demo-shell .d-card h3 { font-size: clamp(21px, 2vw, 26px); line-height: 1.2; }
+.demo-shell .d-card p { line-height: 1.65; }
+.demo-shell .toolbar { gap: 8px; flex-wrap: wrap; }
+.demo-shell .toolbar button { min-height: 44px; }
+.demo-shell .d-cards { gap: 24px; }
+.demo-shell .d-secondary { border-top: 1px solid var(--line); }
+.demo-shell .demo-detail-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 32px; margin: 35px 0 10px; max-width: 1000px; }
+.demo-shell .demo-detail-list > div { border-top: 1px solid var(--line); padding-top: 18px; }
+.demo-shell .demo-detail-list h3 { font-family: var(--heading); font-weight: var(--weight); font-size: 22px; margin-bottom: 10px; }
+.demo-shell .demo-detail-list p { opacity: .85; line-height: 1.65; }
+.demo-shell .catalogue-photo { width: 100%; background-repeat: no-repeat; background-color: var(--paper); }
+.demo-shell .product-photo { aspect-ratio: 1; background-image: url('/demo-products.png'); background-size: 300% 200%; }
+.demo-shell .property-photo { aspect-ratio: 3 / 2; background-image: url('/demo-properties.png'); background-size: 200% 200%; }
+/* Technology: restrained, structured, with service cards rather than retail cards. */
+.demo-corporate.demo-shell .d-card { border-top: 3px solid var(--accent); border-right: 0; border-left: 0; border-bottom: 1px solid var(--line); padding: 26px 0; }
+.demo-corporate.demo-shell .article-icon { border-radius: 7px; }
+.demo-corporate.demo-shell .d-hero .photo { border-radius: 6px; }
+/* Retail: image-led catalogue, spacious product typography. */
+.demo-commerce.demo-shell .d-card { border: 0; padding: 0 0 24px; gap: 10px; border-bottom: 1px solid var(--line); }
+.demo-commerce.demo-shell .d-card .d-kicker { font-size: 11px; margin-top: 5px; }
+.demo-commerce.demo-shell .d-card .d-btn { width: 100%; }
+.demo-commerce.demo-shell .d-card strong { font-size: 17px; font-weight: 600; }
+.demo-commerce.demo-shell .d-hero h1 { font-weight: 400; }
+/* Restaurant: an actual menu arrangement rather than a generic product grid. */
+.demo-restaurant.demo-shell .d-hero .copy { padding: 60px 38px; }
+.demo-restaurant.demo-shell .d-hero h1 { max-width: 16ch; }
+.demo-restaurant.demo-shell .d-hero .photo { filter: brightness(.42); }
+.demo-restaurant.demo-shell .d-cards { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 44px; }
+.demo-restaurant.demo-shell .d-card { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: start; gap: 9px 14px; min-height: 175px; padding: 24px 0; border: 0; border-top: 1px solid var(--line); }
+.demo-restaurant.demo-shell .d-card small { grid-column: 1 / -1; color: var(--accent); }
+.demo-restaurant.demo-shell .d-card h3 { grid-column: 1; grid-row: 2; }
+.demo-restaurant.demo-shell .d-card strong { grid-column: 2; grid-row: 2; color: var(--accent); font-size: 17px; white-space: nowrap; }
+.demo-restaurant.demo-shell .d-card p { grid-column: 1 / -1; }
+.demo-restaurant.demo-shell .d-card button { grid-column: 1 / -1; justify-self: start; border: 0; padding: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+/* Property: spacious listing pictures and clear asking prices. */
+.demo-realestate.demo-shell .d-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.demo-realestate.demo-shell .d-card { padding: 0 0 24px; border: 0; border-bottom: 1px solid var(--line); }
+.demo-realestate.demo-shell .d-hero .copy { padding: 60px; }
+.demo-realestate.demo-shell .d-hero .photo { filter: brightness(.48); }
+.demo-realestate.demo-shell .d-card .d-btn { align-self: flex-start; }
+/* Learning: readable course cards with a clear enrolment action. */
+.demo-education.demo-shell .d-cards { grid-template-columns: repeat(2,minmax(0,1fr)); }
+.demo-education.demo-shell .d-card { padding: 28px; border-color: var(--line); box-shadow: 0 4px 20px #241b4b08; }
+.demo-education.demo-shell .d-card .d-btn { width: 100%; }
+.demo-education.demo-shell .d-hero .photo { border-radius: 14px; }
+/* Studio: editorial type and three different art directions. */
+.demo-creative.demo-shell .d-hero h1 { font-size: clamp(48px, 6.4vw, 92px); line-height: .99; letter-spacing: -.065em; }
+.demo-creative.demo-shell .d-card { border: 0; border-top: 1px solid var(--ink); padding: 12px 0 22px; }
+.demo-creative.demo-shell .design-art { aspect-ratio: 4 / 3; height: auto; overflow: hidden; padding: 22px; gap: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+.demo-creative.demo-shell .design-art span { font-size: clamp(26px, 3vw, 52px); overflow-wrap: anywhere; }
+.demo-creative.demo-shell .design-0 { background: #1c3033; color: #dce8ab; }
+.demo-creative.demo-shell .design-1 { background: #d9b77d; color: #302c23; font-family: Georgia,serif; }
+.demo-creative.demo-shell .design-2 { background: #c94d2c; color: #f8ead9; }
+@media (max-width: 1000px) {
+ .demo-shell .d-nav { flex-wrap: wrap; justify-content: space-between; gap: 10px 20px; }
+ .demo-shell .d-links { order: 3; width: 100%; justify-content: flex-start; }
+ .demo-shell .d-hero .copy { padding-right: 30px; }
+ .demo-shell .d-cards { gap: 18px; }
+ .demo-shell .d-card { min-width: 0; }
+}
+@media (max-width: 650px) {
+ .demo-shell .d-nav { margin-bottom: 18px; }
+ .demo-shell .d-logo { white-space: normal; max-width: 54%; font-size: 20px; }
+ .demo-shell .d-nav .d-btn { max-width: 44%; font-size: 12px; padding: 10px 12px; text-align: center; }
+ .demo-shell .d-links { justify-content: space-between; gap: 6px; }
+ .demo-shell .d-links button { font-size: 13px; }
+ .demo-shell .d-hero .copy { padding: 27px 0 32px; }
+ .demo-shell .d-hero h1 { font-size: clamp(38px, 10.3vw, 50px); }
+ .demo-shell .d-hero .photo { min-height: 265px; }
+ .demo-shell .d-section { padding-top: 40px; padding-bottom: 40px; }
+ .demo-shell .d-section h2 { font-size: 32px; }
+ .demo-shell .demo-detail-list { grid-template-columns: 1fr; gap: 18px; margin-top: 26px; }
+ .demo-shell .d-cards, .demo-restaurant.demo-shell .d-cards, .demo-realestate.demo-shell .d-cards, .demo-education.demo-shell .d-cards { grid-template-columns: 1fr; }
+ .demo-restaurant.demo-shell .d-hero .copy,.demo-realestate.demo-shell .d-hero .copy { padding: 36px 25px; }
+ .demo-restaurant.demo-shell .d-hero h1,.demo-realestate.demo-shell .d-hero h1 { font-size: 43px; }
+ .demo-creative.demo-shell .d-hero h1 { font-size: clamp(44px, 12vw, 64px); }
+ .demo-education.demo-shell .d-card { padding: 22px; }
+}
+@media (prefers-reduced-motion: reduce) {
+ .demo-shell .d-btn { transition: none; }
+ .demo-shell .d-btn:hover { transform: none; }
+}
+@media (max-width: 650px) {
+ .demo-shell .demo-bar { flex-wrap: wrap; }
+ .demo-shell .demo-bar span { display: block; order: 3; width: 100%; text-align: center; font-size: 11px; }
+}

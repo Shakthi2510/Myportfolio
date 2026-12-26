@@ -1,0 +1,216 @@
+/* Final demo refinements only — portfolio styles and desktop compositions stay intact. */
+.distinct .mobile-brand-icon,.distinct .mobile-action-label,.distinct .demo-bar-mobile,.distinct .demo-cta-mobile{display:none}
+.distinct .demo-bar .demo-cta-desktop{color:inherit}
+.distinct .site-wordmark{padding:0}
+.distinct .site-wordmark>span:last-child{min-width:0}
+.distinct .site-filters button,.distinct .d-btn{touch-action:manipulation}
+.distinct .site-filters button:focus-visible{outline-offset:-2px}
+/* Each simulated transaction adopts the current demo's brand, instead of a generic dark modal. */
+.demo-modal{--modal-line:color-mix(in srgb,var(--ink) 20%,transparent)}
+.demo-modal .modal-panel{background:var(--paper);color:var(--ink);border-color:var(--modal-line);border-radius:max(10px,var(--round));max-width:540px}
+.demo-modal .modal-top h2{font-family:var(--heading);font-weight:var(--weight);line-height:1.2;color:var(--ink)}
+.demo-modal .modal-note{color:var(--ink);opacity:.82;font-size:14px}
+.demo-modal .close{color:var(--ink);background:color-mix(in srgb,var(--ink) 8%,var(--paper));width:44px;height:44px;flex:none}
+.demo-modal .form input,.demo-modal .form select,.demo-modal .form textarea{background:color-mix(in srgb,var(--ink) 3%,var(--paper));color:var(--ink);border:1px solid var(--modal-line);font-size:16px;min-height:46px;min-width:0}
+.demo-modal .form label{font-size:14px;color:var(--ink)}
+.demo-modal .btn{background:var(--accent);color:var(--onaccent);border-color:var(--accent);min-height:46px;border-radius:var(--round)}
+.demo-modal .btn.ghost{background:transparent;color:var(--ink);border-color:var(--modal-line)}
+.demo-modal .btn:disabled{opacity:.45;cursor:not-allowed}
+.demo-modal .cart-row{border-color:var(--modal-line)}
+.demo-modal .cart-row button{background:color-mix(in srgb,var(--ink) 9%,var(--paper));color:var(--ink);min-width:44px;min-height:44px}
+.demo-modal .qty{gap:8px}
+.demo-modal .success{color:var(--ink)}
+.demo-modal .modal-result{color:var(--ink);border-color:var(--modal-line);overflow-wrap:anywhere}
+@media(max-width:700px){
+  /* Compact, clear project disclosure and accessible mobile controls. */
+  .distinct .demo-bar{display:grid;grid-template-columns:1fr auto 1fr;gap:8px;flex-wrap:nowrap;padding:7px 12px;min-height:56px;align-items:center;font-size:12px}
+  .distinct .demo-bar a{display:flex;align-items:center;min-height:44px;white-space:nowrap}
+  .distinct .demo-bar .demo-bar-desktop,.distinct .demo-bar .demo-cta-desktop{display:none}
+  .distinct .demo-bar .demo-bar-mobile,.distinct .demo-bar .demo-cta-mobile{display:block;order:initial;width:auto;color:inherit;font-size:12px;line-height:1.2;text-align:center;white-space:nowrap}
+  .distinct .demo-bar .demo-bar-mobile{border:1px solid #ffffff36;padding:5px 8px;border-radius:3px;color:#eee8ed}
+  .distinct .demo-bar .btn{justify-self:end;min-height:40px;padding:8px 12px}
+  .distinct .demo-bar .demo-cta-mobile{color:#282329;font-weight:700}
+  .distinct .site-wrap,.distinct .site-footer{width:calc(100% - 32px)}
+  .distinct .site-header,.distinct .shop-header,.distinct .dining-header{padding:16px 0 10px;gap:8px 12px}
+  .distinct .site-wordmark,.distinct .site-header>.site-wordmark{max-width:none;min-width:0;display:flex;align-items:center;gap:8px;font-size:clamp(20px,5.6vw,24px);font-weight:var(--weight);letter-spacing:-.035em;text-align:left}
+  .distinct .site-header>.site-wordmark{flex:1}
+  .distinct .mobile-brand-icon{width:32px;height:32px;display:grid;place-items:center;flex:none;border:1px solid var(--line);border-radius:var(--round);color:var(--accent)}
+  .distinct .site-header>.d-btn{max-width:none;flex:none;font-size:13px;min-height:44px;padding:10px 14px}
+  .distinct .desktop-action-label{display:none}.distinct .mobile-action-label{display:inline}
+  .distinct .site-menu,.distinct .site-header>.site-menu,.distinct .shop-header .site-menu,.distinct .dining-header .site-menu{width:100%;gap:0;justify-content:flex-start;overflow-x:auto;border-top:1px solid var(--line);padding-top:3px}
+  .distinct .site-menu button{padding:8px 15px 8px 0;font-size:14px;min-height:44px}
+  .distinct .site-menu button+button{padding-left:15px}
+  .distinct .site-menu button:last-child{padding-right:0}
+  .distinct .site-space{padding:38px 0;scroll-margin-top:64px}
+  .distinct #about{scroll-margin-top:64px}
+  .distinct h1{font-size:clamp(36px,10vw,47px);line-height:1.06;letter-spacing:-.045em;text-wrap:balance}
+  .distinct h2{font-size:clamp(27px,7.7vw,34px);line-height:1.15;text-wrap:balance}
+  .distinct h3{font-size:21px}
+  .distinct p{font-size:16px;line-height:1.62}
+  .distinct .site-label{font-size:12px;letter-spacing:.08em}
+  .distinct .site-filters{flex-wrap:nowrap;overflow-x:auto;gap:8px;scrollbar-width:none;padding:2px 1px 5px;margin-inline:-1px;max-width:100%}
+  .distinct .site-filters::-webkit-scrollbar{display:none}
+  .distinct .site-filters button{white-space:nowrap;flex:none;min-height:44px;padding:9px 14px;font-size:14px}
+  .distinct .d-btn{min-height:48px;font-size:14px;padding:12px 18px}
+  .distinct .site-footer{align-items:stretch;gap:15px;padding:24px 0 calc(24px + env(safe-area-inset-bottom,0px))}
+  .distinct .site-footer strong{font-size:25px}
+  .distinct .site-footer>button{width:100%;justify-content:center}
+  .distinct .site-footer>a{min-height:44px;display:flex;align-items:center}
+  .distinct .site-about{gap:14px;padding:32px 0}
+  .distinct .about-lead h2{margin:10px 0 12px}
+  .distinct .about-lead p{margin-bottom:14px}
+  .distinct .about-steps{gap:0}
+  .distinct .about-steps>div{padding:15px 0;border-bottom:1px solid var(--line)}
+  .distinct .about-steps h3{font-size:18px;margin-bottom:5px}
+  .distinct .about-steps p{font-size:15px}
+  /* Oak Relay: sharp edges, stacked enterprise hero and a compact proof strip. */
+  .demo-corporate.distinct .mobile-brand-icon{background:#142c45;color:#fff;border-radius:5px}
+  .corp-hero{border-radius:7px}
+  .corp-copy{padding:27px 21px 24px}
+  .corp-copy h1{font-size:clamp(36px,10.3vw,46px);margin:12px 0 16px}
+  .corp-copy p{margin-bottom:22px}
+  .corp-copy .site-actions{display:grid;grid-template-columns:1fr;gap:9px}
+  .corp-copy .site-actions .d-btn{width:100%;padding:11px}
+  .corp-hero .site-scene{aspect-ratio:1.8}
+  .corp-value{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;margin-top:12px;border:1px solid var(--line);border-radius:5px;overflow:hidden;background:#fff}
+  .corp-value>div{flex-direction:column;text-align:center;justify-content:flex-start;gap:7px;padding:14px 7px;font-size:12px;line-height:1.35}
+  .corp-value>div+div{border-top:0;border-left:1px solid var(--line)}
+  .corp-value svg{width:21px;height:21px}
+  .corp-services{gap:22px}
+  .corp-service-intro p{margin:11px 0 15px}
+  .corp-service-list article{padding:20px 0;grid-template-columns:42px minmax(0,1fr);gap:10px 13px}
+  .corp-service-list article h3{font-size:20px}
+  .corp-service-list article p{font-size:15px}
+  .corp-service-list .text-action{min-height:44px}
+  /* Thread & Day: fashion storefront, full-width campaign and two-column shopping grid. */
+  .demo-commerce.distinct .mobile-brand-icon{border-radius:50%;background:transparent}
+  .shop-header{grid-template-columns:minmax(0,1fr) auto!important}
+  .shop-header .site-wordmark{font-family:Georgia,serif;font-size:28px}
+  .shop-bag{gap:6px;font-size:14px;padding:0}
+  .shop-editorial{grid-template-columns:1fr;margin:0 -16px;background:#e7dccc}
+  .shop-editorial .site-scene{aspect-ratio:1.27}
+  .shop-editorial-copy{padding:24px 24px 30px}
+  .shop-editorial-copy h1{font-size:clamp(39px,10.5vw,47px);max-width:100%}
+  .shop-editorial-copy p{margin:12px 0 20px}
+  .shop-editorial-copy .d-btn{width:100%}
+  .shop-catalogue-head h2{font-size:30px;max-width:10ch}
+  .shop-catalogue-head span{font-size:13px;white-space:nowrap}
+  .shop-catalogue-grid{gap:18px}
+  .shop-catalogue-grid .site-filters{flex-wrap:nowrap}
+  .shop-products article{gap:8px}
+  .shop-products .product-photo{border:1px solid var(--line)}
+  .shop-product-info h3{font-size:19px;min-height:0;line-height:1.2}
+  .shop-products p{font-size:14px;line-height:1.5}
+  .shop-products .d-btn{min-height:46px;font-size:13px;padding:10px 6px}
+  /* Olive & Pan: immersive full-bleed dining photo and classic menu typography. */
+  .dining-header{grid-template-columns:minmax(0,1fr) auto!important}
+  .dining-header .site-wordmark{font-size:27px;gap:7px}
+  .dining-header .mobile-brand-icon{border-color:#cf9d6070;color:var(--accent);border-radius:50%}
+  .dining-header>.d-btn{min-height:44px;font-size:12px;padding:9px 10px}
+  .dining-hero{margin:0 -16px;min-height:450px}
+  .dining-hero .site-scene{filter:brightness(.38)}
+  .dining-title{padding:36px 22px}
+  .dining-title h1{font-size:clamp(40px,10.7vw,54px);margin:14px 0 18px}
+  .dining-title p{font-size:16px;margin-bottom:24px}
+  .dining-title .d-btn{padding:13px 25px}
+  .dining-menu-title{margin-bottom:24px}
+  .dining-menu-title .site-filters{justify-content:flex-start;margin-top:16px}
+  .menu-group>h3{font-size:29px;padding-bottom:10px}
+  .menu-dish{padding:17px 0;gap:10px}
+  .dish-name{font-size:21px;min-height:44px;line-height:1.15}
+  .menu-dish p{font-size:14px;margin-top:3px;line-height:1.5}
+  .menu-dish strong{font-size:16px;padding-top:12px}
+  .dining-reserve{padding:25px 0;gap:15px}
+  .dining-reserve .d-btn{width:100%}
+  /* Garden Key: photo-first listings, highly visible property search and facts. */
+  .property-header .mobile-brand-icon{background:#315745;color:#fff}
+  .property-hero-photo{min-height:330px;margin:0 -16px}
+  .property-hero-photo>div:last-child{padding:28px 27px 72px}
+  .property-hero-photo h1{font-size:clamp(39px,10.3vw,48px);line-height:1.06}
+  .property-hero-photo p{font-size:16px;margin-top:12px}
+  .property-search{margin:-50px 0 0;grid-template-columns:1fr 1fr;gap:14px 9px;padding:16px;box-shadow:0 6px 20px #18362919}
+  .property-search>div{font-size:14px;min-width:0}
+  .property-search small{font-size:12px}
+  .property-search label{min-width:0}
+  .property-search select{min-height:44px;font-size:16px}
+  .listing-heading{gap:14px;margin-bottom:18px}
+  .property-grid{gap:22px}
+  .property-grid article{border-radius:4px;overflow:hidden}
+  .listing-body{padding:18px;gap:12px}
+  .listing-body h3{font-size:26px}
+  .listing-body .d-btn{width:100%;align-self:stretch}
+  .listing-facts{gap:14px;flex-wrap:wrap;font-size:14px}
+  /* Bright Desk: soft learning panels and course rows with clearer enrolment controls. */
+  .academy-header .mobile-brand-icon{background:#e8e4fb;color:#57419e;border:0;border-radius:9px}
+  .academy-hero{padding:23px 18px;border-radius:16px;gap:18px}
+  .academy-copy h1{font-size:clamp(36px,9.7vw,45px);margin:12px 0 15px}
+  .academy-copy p{margin-bottom:17px}
+  .academy-copy>.d-btn{width:100%}
+  .academy-benefits{gap:9px 16px;margin-top:17px;font-size:13px}
+  .academy-photo{padding-bottom:14px}
+  .academy-photo .site-scene{min-height:0;aspect-ratio:1.5;border-radius:10px}
+  .academy-photo-caption{padding:12px;left:9px;right:9px;font-size:14px}
+  .academy-courses{gap:17px}
+  .academy-courses>div:first-child p{margin:10px 0 15px}
+  .course-list article{grid-template-columns:42px minmax(0,1fr);padding:16px;gap:11px}
+  .course-body h3{font-size:20px}
+  .course-body p{font-size:15px;line-height:1.5}
+  .course-body .site-label{font-size:12px;letter-spacing:0}
+  .course-action{grid-column:1/-1;justify-content:space-between;border-top:1px solid var(--line);padding-top:12px;margin-top:0}
+  .course-action .d-btn{min-height:44px;padding:10px 18px}
+  .academy-about .about-steps{gap:10px}
+  .academy-about .about-steps>div{padding:16px}
+  /* Ink & Angle: distinctive editorial type, strong full-bleed framing, generous case studies. */
+  .studio-header .mobile-brand-icon{border-color:var(--ink);background:var(--ink);color:#fff;border-radius:0}
+  .studio-header .studio-contact{font-size:14px;min-height:44px;white-space:nowrap}
+  .studio-masthead-text{padding:28px 0 20px;gap:17px}
+  .studio-masthead-text h1{font-size:clamp(49px,13vw,68px);line-height:.93;letter-spacing:-.073em;max-width:10ch;text-wrap:initial}
+  .studio-masthead-text p{font-size:16px;margin-bottom:6px}
+  .studio-masthead .site-scene{margin:0 -16px;width:calc(100% + 32px);aspect-ratio:1.5;min-height:0}
+  .studio-work-top{gap:15px;margin-bottom:20px}
+  .studio-projects{gap:30px}
+  .studio-art{padding:20px;aspect-ratio:1.23}
+  .studio-project-0 .studio-art{aspect-ratio:1.23}
+  .studio-caption{padding-top:12px;margin-top:12px;gap:9px}
+  .studio-caption h3{font-size:25px;margin:5px 0 8px}
+  .studio-caption p{font-size:15px}
+  .studio-caption .text-action{font-size:15px;min-height:44px}
+  .demo-modal{align-items:end;justify-items:center;padding:0}
+  .demo-modal .modal-panel{max-height:calc(100dvh - 24px);width:100%;max-width:540px;padding:22px 20px calc(22px + env(safe-area-inset-bottom,0px));border-radius:20px 20px 0 0;overscroll-behavior:contain;box-shadow:0 -8px 50px #0004}
+  .demo-modal .modal-top h2{font-size:25px}
+  .demo-modal .modal-note{font-size:14px}
+  .demo-modal .form{gap:14px}
+}
+@media(max-width:360px){
+  .distinct .site-wrap,.distinct .site-footer{width:calc(100% - 24px)}
+  .distinct .site-header>.site-wordmark,.distinct .site-wordmark{font-size:19px;gap:6px}
+  .distinct .mobile-brand-icon{width:27px;height:27px}
+  .distinct .mobile-brand-icon svg{width:16px}
+  .distinct .site-menu button+button{padding-left:10px}.distinct .site-menu button{padding-right:10px}
+  .distinct .demo-bar{padding-inline:8px;gap:5px}
+  .distinct .demo-bar .demo-bar-mobile{padding:4px 5px;font-size:11px}
+  .distinct .demo-bar .btn{padding:7px 9px}
+  .distinct .site-header>.d-btn{padding:10px 11px}
+  .shop-editorial,.dining-hero,.property-hero-photo,.studio-masthead .site-scene{margin-inline:-12px}
+  .studio-masthead .site-scene{width:calc(100% + 24px)}
+  .shop-products{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+  .shop-product-info h3{font-size:17px}
+  .shop-products p{font-size:13px}
+  .shop-products .d-btn{font-size:12px}
+  .dining-header .site-wordmark{font-size:22px}
+  .dining-header>.d-btn{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){.distinct *{scroll-behavior:auto!important;transition:none!important}}
+#root:has(.demo-restaurant.distinct) .demo-modal{color-scheme:dark}
+#root:has(.distinct:not(.demo-restaurant)) .demo-modal{color-scheme:light}
+#root:has(.distinct) #toast{background:#29242b;color:white;border:1px solid #fff3;box-shadow:0 4px 18px #0003}
+@media(max-width:700px){
+  .demo-corporate.distinct .corp-header .site-menu button:last-child{display:none}
+  .demo-education.distinct .academy-header .site-menu button:first-child{display:none}
+  .demo-education.distinct .academy-header .site-menu button:nth-child(2){padding-left:0}
+  #root:has(.distinct) #toast{top:66px;bottom:auto;max-width:calc(100% - 32px);width:max-content;font-size:14px}
+}
+@media(max-width:700px){
+  .corp-services,.shop-catalogue-grid,.academy-courses{grid-template-columns:minmax(0,1fr)}
+  .corp-services>*,.shop-catalogue-grid>*,.academy-courses>*{min-width:0}
+}
